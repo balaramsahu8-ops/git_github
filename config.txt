@@ -1,0 +1,2 @@
+Initialize application config
+Add environment-specific setting
